@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130858932435",
+    "project_id": "trustchain-a7032",
+    "storage_bucket": "trustchain-a7032.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130858932435:android:5db9271c944118a503dc26",
+        "android_client_info": {
+          "package_name": "com.noideabro.trustchain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATrGVG6SAdJAJB6dy2X4o5BaACVTJfK-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

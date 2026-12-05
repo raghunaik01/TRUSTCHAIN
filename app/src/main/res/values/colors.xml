@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- TRUSTCHAIN Brand Colours -->
+    <color name="trust_primary">#10243A</color>
+    <color name="trust_primary_dark">#091827</color>
+    <color name="trust_accent">#13C6B3</color>
+
+    <!-- Background Colours -->
+    <color name="trust_background">#F5F8FC</color>
+    <color name="trust_surface">#FFFFFFFF</color>
+
+    <!-- Text Colours -->
+    <color name="trust_text_primary">#172B42</color>
+    <color name="trust_text_secondary">#63758A</color>
+
+    <!-- Status Colours -->
+    <color name="trust_success">#16865B</color>
+    <color name="trust_warning">#E69A28</color>
+    <color name="trust_danger">#D94343</color>
+
+</resources>
